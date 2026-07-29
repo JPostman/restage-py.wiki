@@ -8,6 +8,7 @@ RML provides a graphical view of how REST operations are organized, which operat
 ---
 
 ![REST Modeling Language (RML)](https://raw.githubusercontent.com/JPostman/resources/refs/heads/main/rml.jpg)
+![REST Modeling Language (RML)](https://raw.githubusercontent.com/JPostman/resources/refs/heads/main/rml_select.jpg)
 
 ## Purpose
 
